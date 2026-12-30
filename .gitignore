@@ -1,0 +1,18 @@
+# Environments
+venv/
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Vector database local storage
+vectorstore/
+
+# IDEs
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
